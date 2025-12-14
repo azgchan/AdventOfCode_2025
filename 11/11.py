@@ -3,8 +3,8 @@ import time
 startTime = time.time()
 
 # Ingest input
-# with open("11/11_sample.txt") as f:
-with open("11/11_input.txt") as f:
+with open("11/11_sample.txt") as f:
+# with open("11/11_input.txt") as f:
     lines = f.readlines()
     lines = [line.strip() for line in lines]
 
